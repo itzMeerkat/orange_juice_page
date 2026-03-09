@@ -1,0 +1,43 @@
+---
+import { t, tArray } from "@/i18n/utils";
+import type { Locale } from "@/i18n/utils";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const items = tArray(locale, "painPoints.items");
+
+const icons: Record<string, string> = {
+  scatter: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" /></svg>`,
+  repeat: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" /></svg>`,
+  conflict: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" /></svg>`,
+  chart: `<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>`,
+};
+---
+
+<section id="pain-points" class="section-padding bg-navy-50/50">
+  <div class="section-container">
+    <div class="text-center max-w-2xl mx-auto">
+      <span class="reveal text-sm font-semibold uppercase tracking-wider text-accent-600">
+        {t(locale, "painPoints.label")}
+      </span>
+      <h2 class="reveal reveal-delay-1 section-title mt-3">
+        {t(locale, "painPoints.title")}
+      </h2>
+    </div>
+
+    <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      {items.map((item, i) => (
+        <div class={`reveal reveal-delay-${i + 1} group relative bg-white rounded-2xl p-6 shadow-sm border border-navy-100 hover:shadow-lg hover:border-accent-200 transition-all duration-300`}>
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-red-500 flex items-center justify-center mb-4 group-hover:bg-accent-50 group-hover:text-accent-600 transition-colors duration-300">
+            <Fragment set:html={icons[item.icon] || icons.scatter} />
+          </div>
+          <h3 class="text-lg font-semibold text-navy-900 mb-2">{item.title}</h3>
+          <p class="text-sm leading-relaxed text-navy-600">{item.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

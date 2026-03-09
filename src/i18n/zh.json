@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "Orange Juice — AI 知识运营管理解决方案",
+    "description": "把文档和聊天记录中的碎片知识沉淀为可管理的 Claim，按主题生成只读 Master 视图，通过问答、维护、报表和 MCP 输出帮助组织提升知识复用效率。"
+  },
+  "nav": {
+    "features": "核心能力",
+    "howItWorks": "工作流程",
+    "roles": "适用角色",
+    "integration": "集成能力",
+    "cta": "开始使用",
+    "langSwitch": "EN"
+  },
+  "hero": {
+    "badge": "AI 驱动的知识运营管理解决方案",
+    "title": "让碎片知识变成",
+    "titleHighlight": "可管理的资产",
+    "subtitle": "从文档和聊天记录中自动提取结构化知识条目（Claim），按主题组织为可消费的 Master 视图，通过问答、维护、报表和 MCP 能力帮助团队提升知识复用效率。",
+    "primaryCta": "开始使用",
+    "secondaryCta": "了解更多"
+  },
+  "painPoints": {
+    "label": "行业痛点",
+    "title": "你的团队是否也面临这些挑战？",
+    "items": [
+      {
+        "icon": "scatter",
+        "title": "知识碎片化",
+        "description": "大量知识分散在文档和聊天记录中，同一个问题在多处重复出现，难以统一管理。"
+      },
+      {
+        "icon": "repeat",
+        "title": "经验反复流失",
+        "description": "有经验的人在聊天中回答过很多次，但这些知识没有被沉淀，新人难以快速获得可信答案。"
+      },
+      {
+        "icon": "conflict",
+        "title": "口径冲突频发",
+        "description": "不同来源的信息互相矛盾，缺乏冲突识别和裁决机制，一线人员无所适从。"
+      },
+      {
+        "icon": "chart",
+        "title": "价值难以量化",
+        "description": "管理者难以评估知识系统的实际收益，缺少有说服力的量化报表来支持持续投入。"
+      }
+    ]
+  },
+  "solution": {
+    "label": "解决方案",
+    "title": "以 Claim 为原子，以 Topic 为视图",
+    "subtitle": "Orange Juice 采用独特的 Claim-Topic 架构，将碎片知识转化为结构化、可追溯、可维护的知识资产。",
+    "steps": [
+      {
+        "label": "原始输入",
+        "description": "文档、聊天记录、FAQ"
+      },
+      {
+        "label": "Claim 抽取",
+        "description": "AI 自动提取原子知识条目"
+      },
+      {
+        "label": "Topic 组织",
+        "description": "按主题聚合为 Master 视图"
+      },
+      {
+        "label": "知识消费",
+        "description": "问答、浏览、API/MCP 输出"
+      }
+    ],
+    "claimTitle": "什么是 Claim？",
+    "claimDescription": "Claim 是系统中的最小知识单元——一条可独立验证的结构化知识表述，包含标准化内容、来源证据和状态标记。每条 Claim 都可被追溯、维护和引用。",
+    "topicTitle": "什么是 Master 视图？",
+    "topicDescription": "Master 视图是由系统根据同一主题下所有有效 Claim 自动生成的只读摘要视图，包含结论、关键要点、流程步骤、异常项和冲突提示——始终反映最新知识状态。"
+  },
+  "features": {
+    "label": "核心能力",
+    "title": "从导入到输出的完整闭环",
+    "subtitle": "覆盖知识的采集、治理、消费和度量全链路，形成持续运转的知识运营飞轮。",
+    "items": [
+      {
+        "icon": "extract",
+        "title": "智能知识抽取",
+        "description": "支持 PDF、DOCX、Markdown 文档上传和聊天记录导入，AI 自动解析内容并提取结构化 Claim。"
+      },
+      {
+        "icon": "claim",
+        "title": "Claim 生命周期管理",
+        "description": "支持有效、无效、过期状态流转，自动检测相似条目和疑似冲突，并提醒人类介入做出决定。"
+      },
+      {
+        "icon": "topic",
+        "title": "Topic Master 视图",
+        "description": "按主题自动聚合 Claim，生成包含摘要、知识点和 SOP 的只读 Master 视图，随 Claim 变化自动更新。"
+      },
+      {
+        "icon": "qa",
+        "title": "基于证据的智能问答",
+        "description": "问答优先按 Topic 召回，基于有效 Claim 和证据生成可引用的答案。"
+      },
+      {
+        "icon": "maintain",
+        "title": "维护工作台",
+        "description": "集中展示低质量、过期和冲突 Claim，进入人在回路的冲突解决流程，所有操作留痕可追溯。"
+      },
+      {
+        "icon": "report",
+        "title": "量化报表与分析",
+        "description": "涵盖输入统计、Claim/Topic 资产统计、引用统计、维护统计和使用趋势，让知识运营的价值有据可查。"
+      }
+    ]
+  },
+  "howItWorks": {
+    "label": "工作流程",
+    "title": "五步形成知识运营闭环",
+    "steps": [
+      {
+        "number": "01",
+        "title": "导入资料",
+        "description": "上传文档、导入聊天记录或连接第三方平台，系统创建处理管线自动解析。"
+      },
+      {
+        "number": "02",
+        "title": "抽取 Claim",
+        "description": "AI 从原始内容中抽取 Claim，区分类型、绑定来源、生成摘要。"
+      },
+      {
+        "number": "03",
+        "title": "组织 Topic",
+        "description": "根据标签自动归属 Topic，更新对应的 Master 视图。"
+      },
+      {
+        "number": "04",
+        "title": "问答消费",
+        "description": "用户提问时系统召回相关 Topic，基于有效 Claim 和证据生成答案，附带完整引用链。"
+      },
+      {
+        "number": "05",
+        "title": "维护治理",
+        "description": "人在回路处理冲突、标记失效条目、补充说明，所有操作记入日志，驱动知识库持续优化。"
+      }
+    ]
+  },
+  "roles": {
+    "label": "适用角色",
+    "title": "为每个角色创造价值",
+    "items": [
+      {
+        "icon": "user",
+        "title": "一线使用者",
+        "personas": "研发工程师 · 客服 · 实施工程师 · 交付人员",
+        "benefits": [
+          "在AI工作流中获得可追溯来源的答案",
+          "可靠地获取领域知识"
+        ]
+      },
+      {
+        "icon": "maintainer",
+        "title": "知识维护者",
+        "personas": "团队负责人 · 工程师 · 客服主管 · 知识运营人员",
+        "benefits": [
+          "主动提示低质量、过期或冲突 Claim",
+          "使维护工作可被量化观察，写文档不再是“隐形英雄”"
+        ]
+      },
+      {
+        "icon": "manager",
+        "title": "管理者",
+        "personas": "部门经理 · 中层管理者 · 业务负责人",
+        "benefits": [
+          "量化 Claim 和 Topic 资产规模",
+          "量化团队成员对 AI 工作流的贡献",
+          "直观获取 AI 工具在日常工作中实际收益",
+          "用数据支持持续投入决策"
+        ]
+      }
+    ]
+  },
+  "mcp": {
+    "label": "开放集成",
+    "title": "通过 MCP 无缝接入 AI 工作流",
+    "subtitle": "Orange Juice 通过 Model Context Protocol 对外暴露 Topic 和 Claim 能力，让外部 AI 工作流可以直接消费结构化知识，而不是解析原始文档。",
+    "capabilities": [
+      "search_topics — 搜索主题",
+      "get_topic_master — 获取主题 Master 视图",
+      "list_topic_claims — 列出主题下的 Claim",
+      "search_claims — 搜索知识条目",
+      "get_claim — 获取条目详情",
+      "get_claim_evidence — 获取条目证据"
+    ],
+    "description": "每个 MCP 调用返回结构化数据，包含 ID、状态、时间戳和来源 Claim 列表，确保外部系统可在 Topic 级理解基础上按需下钻到 Claim 级证据。"
+  },
+  "cta": {
+    "title": "准备好让知识真正流动起来了吗？",
+    "subtitle": "从导入第一份文档开始，体验从碎片到资产的知识运营闭环。",
+    "button": "立即开始"
+  },
+  "footer": {
+    "product": "Orange Juice",
+    "tagline": "AI 知识运营管理平台",
+    "copyright": "© 2026 Orange Juice. All rights reserved."
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Orange Juice — AI Knowledge Operations Platform",
+    "description": "Transform scattered knowledge from documents and chat logs into manageable Claims, organize them into Topic Master views, and boost knowledge reuse through Q&A, maintenance, reports, and MCP output."
+  },
+  "nav": {
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "roles": "For Teams",
+    "integration": "Integration",
+    "cta": "Get Started",
+    "langSwitch": "中文"
+  },
+  "hero": {
+    "badge": "AI-Powered Knowledge Operations Platform",
+    "title": "Turn fragmented knowledge into",
+    "titleHighlight": "manageable assets",
+    "subtitle": "Automatically extract structured knowledge claims from documents and chat logs, organize them into consumable Topic Master views, and empower your team with evidence-backed Q&A, maintenance tools, analytics, and MCP integration.",
+    "primaryCta": "Get Started",
+    "secondaryCta": "Learn More"
+  },
+  "painPoints": {
+    "label": "The Problem",
+    "title": "Does your team face these challenges?",
+    "items": [
+      {
+        "icon": "scatter",
+        "title": "Fragmented Knowledge",
+        "description": "Critical knowledge is scattered across documents and chat logs. The same questions appear repeatedly with no unified source of truth."
+      },
+      {
+        "icon": "repeat",
+        "title": "Expertise Loss",
+        "description": "Experienced team members answer the same questions over and over in chat, but this knowledge is never captured. New hires struggle to find reliable answers."
+      },
+      {
+        "icon": "conflict",
+        "title": "Conflicting Information",
+        "description": "Different sources contradict each other with no mechanism to detect or resolve conflicts. Frontline staff are left guessing."
+      },
+      {
+        "icon": "chart",
+        "title": "Unquantifiable Value",
+        "description": "Managers can't measure the ROI of knowledge systems. There are no convincing metrics to justify continued investment."
+      }
+    ]
+  },
+  "solution": {
+    "label": "The Solution",
+    "title": "Atomic Claims, Organized Topics",
+    "subtitle": "Orange Juice uses a unique Claim-Topic architecture to transform fragmented knowledge into structured, traceable, and maintainable knowledge assets.",
+    "steps": [
+      {
+        "label": "Raw Input",
+        "description": "Documents, chat logs, FAQs"
+      },
+      {
+        "label": "Claim Extraction",
+        "description": "AI extracts atomic knowledge units"
+      },
+      {
+        "label": "Topic Organization",
+        "description": "Aggregated into Master views by topic"
+      },
+      {
+        "label": "Knowledge Consumption",
+        "description": "Q&A, browsing, API/MCP output"
+      }
+    ],
+    "claimTitle": "What is a Claim?",
+    "claimDescription": "A Claim is the smallest knowledge unit in the system — a structured, independently verifiable statement with standardized content, source evidence, and status tracking. Every Claim is traceable, maintainable, and citable.",
+    "topicTitle": "What is a Topic Master?",
+    "topicDescription": "A Topic Master is an auto-generated, read-only summary view built from all active Claims under a topic. It includes conclusions, key points, procedures, exceptions, and conflict alerts — always reflecting the latest knowledge state."
+  },
+  "features": {
+    "label": "Core Features",
+    "title": "A complete loop from import to insight",
+    "subtitle": "Covering the full knowledge lifecycle — acquisition, governance, consumption, and measurement — to create a continuously improving knowledge operations flywheel.",
+    "items": [
+      {
+        "icon": "extract",
+        "title": "Smart Knowledge Extraction",
+        "description": "Upload PDF, DOCX, and Markdown documents or import chat logs. AI automatically parses content and extracts structured Draft Claims."
+      },
+      {
+        "icon": "claim",
+        "title": "Claim Lifecycle Management",
+        "description": "From Draft to Published, with active, invalid, and expired states. Automatic detection of similar entries and suspected conflicts."
+      },
+      {
+        "icon": "topic",
+        "title": "Topic Master Views",
+        "description": "Claims are auto-aggregated by topic into read-only Master views with summaries, key points, procedures, exceptions, and conflicts — auto-refreshed on changes."
+      },
+      {
+        "icon": "qa",
+        "title": "Evidence-Based Q&A",
+        "description": "Questions are matched to Topics first, then answered using active Claims with full evidence citations. Conflicts are surfaced explicitly."
+      },
+      {
+        "icon": "maintain",
+        "title": "Maintenance Workbench",
+        "description": "A centralized dashboard for low-quality, expired, and conflicting Claims. Edit, flag, annotate — every action is logged and traceable."
+      },
+      {
+        "icon": "report",
+        "title": "Analytics & Reports",
+        "description": "Comprehensive metrics covering input stats, Claim/Topic asset counts, citation tracking, maintenance stats, and usage trends — making knowledge ROI visible."
+      }
+    ]
+  },
+  "howItWorks": {
+    "label": "How It Works",
+    "title": "Five steps to a knowledge operations loop",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Import Sources",
+        "description": "Upload documents, import chat logs, or connect third-party platforms. The system creates processing pipelines automatically."
+      },
+      {
+        "number": "02",
+        "title": "Extract Claims",
+        "description": "AI extracts Draft Claims from raw content — categorizing, linking sources, and generating summaries. Safe entries are auto-published."
+      },
+      {
+        "number": "03",
+        "title": "Organize Topics",
+        "description": "Claims are auto-assigned to Topics by tags. Master views are generated and auto-flagged as stale when underlying Claims change."
+      },
+      {
+        "number": "04",
+        "title": "Query & Consume",
+        "description": "Users ask questions and get answers backed by relevant Topics and active Claims, with full citation chains."
+      },
+      {
+        "number": "05",
+        "title": "Maintain & Govern",
+        "description": "Maintainers resolve conflicts, flag invalid entries, and add annotations. All actions are logged, driving continuous knowledge improvement."
+      }
+    ]
+  },
+  "roles": {
+    "label": "For Teams",
+    "title": "Value for every role",
+    "items": [
+      {
+        "icon": "user",
+        "title": "Frontline Users",
+        "personas": "Engineers · Support Staff · Implementation Specialists · Delivery Teams",
+        "benefits": [
+          "Get trusted answers fast",
+          "See Claim citations and evidence for every answer",
+          "Understand current consensus by Topic"
+        ]
+      },
+      {
+        "icon": "maintainer",
+        "title": "Knowledge Maintainers",
+        "personas": "Team Leads · Senior Engineers · Support Managers · Knowledge Ops",
+        "benefits": [
+          "Spot low-quality, expired, or conflicting Claims",
+          "Manage Claim status and add annotations from a workbench",
+          "Monitor Topic Master completeness and freshness"
+        ]
+      },
+      {
+        "icon": "manager",
+        "title": "Managers",
+        "personas": "Department Heads · Middle Management · Business Owners",
+        "benefits": [
+          "Quantify Claim and Topic asset growth",
+          "Track knowledge reuse and maintenance effectiveness",
+          "Use data to support continued investment decisions"
+        ]
+      }
+    ]
+  },
+  "mcp": {
+    "label": "Open Integration",
+    "title": "Seamless AI workflow integration via MCP",
+    "subtitle": "Orange Juice exposes Topic and Claim capabilities through the Model Context Protocol, enabling external AI workflows to consume structured knowledge directly — no raw document parsing required.",
+    "capabilities": [
+      "search_topics — Search topics",
+      "get_topic_master — Get Topic Master view",
+      "list_topic_claims — List Claims under a topic",
+      "search_claims — Search knowledge entries",
+      "get_claim — Get entry details",
+      "get_claim_evidence — Get entry evidence",
+      "get_topic_conflicts — Get topic conflicts"
+    ],
+    "description": "Every MCP call returns structured data with IDs, status, timestamps, and source Claim references — ensuring external systems can understand at the Topic level and drill down to Claim-level evidence as needed."
+  },
+  "cta": {
+    "title": "Ready to make knowledge truly flow?",
+    "subtitle": "Start by importing your first document and experience the complete knowledge operations loop — from fragments to assets.",
+    "button": "Get Started Now"
+  },
+  "footer": {
+    "product": "Orange Juice",
+    "tagline": "AI Knowledge Operations Platform",
+    "copyright": "© 2026 Orange Juice. All rights reserved."
+  }
+}

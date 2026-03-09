@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white text-navy-900 font-sans;
+  }
+
+  ::selection {
+    @apply bg-accent-100 text-accent-900;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply mx-auto max-w-container px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-20 lg:py-28;
+  }
+
+  .section-title {
+    @apply text-3xl lg:text-4xl font-bold tracking-tight text-navy-900;
+  }
+
+  .section-subtitle {
+    @apply mt-4 text-lg text-navy-600 max-w-2xl;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2
+           rounded-lg bg-accent-500 px-6 py-3
+           text-base font-semibold text-white
+           shadow-lg shadow-accent-500/25
+           transition-all duration-200
+           hover:bg-accent-600 hover:shadow-xl hover:shadow-accent-500/30
+           hover:-translate-y-0.5
+           active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2
+           rounded-lg border-2 border-navy-200 bg-white px-6 py-3
+           text-base font-semibold text-navy-700
+           transition-all duration-200
+           hover:border-navy-300 hover:bg-navy-50
+           hover:-translate-y-0.5
+           active:translate-y-0;
+  }
+}
+
+/* Scroll-reveal animation states */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+.reveal-delay-5 { transition-delay: 0.5s; }

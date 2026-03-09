@@ -1,0 +1,30 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Navbar from "@/components/Navbar.astro";
+import Hero from "@/components/Hero.astro";
+import PainPoints from "@/components/PainPoints.astro";
+import SolutionOverview from "@/components/SolutionOverview.astro";
+import Features from "@/components/Features.astro";
+import HowItWorks from "@/components/HowItWorks.astro";
+import ValueByRole from "@/components/ValueByRole.astro";
+import McpIntegration from "@/components/McpIntegration.astro";
+import CallToAction from "@/components/CallToAction.astro";
+import Footer from "@/components/Footer.astro";
+
+const locale = "en" as const;
+---
+
+<Layout locale={locale}>
+  <Navbar locale={locale} />
+  <main>
+    <Hero locale={locale} />
+    <PainPoints locale={locale} />
+    <SolutionOverview locale={locale} />
+    <Features locale={locale} />
+    <HowItWorks locale={locale} />
+    <ValueByRole locale={locale} />
+    <McpIntegration locale={locale} />
+    <CallToAction locale={locale} />
+  </main>
+  <Footer locale={locale} />
+</Layout>
