@@ -54,9 +54,9 @@ const { locale } = Astro.props;
       </div>
     </div>
 
-    <!-- Hero visual: abstract knowledge flow diagram -->
+    <!-- Hero visual: knowledge flow diagram -->
     <div class="reveal reveal-delay-4 mt-16 lg:mt-24 max-w-4xl mx-auto">
-      <div class="relative rounded-2xl bg-gradient-to-br from-navy-900 to-navy-800 p-8 lg:p-12 shadow-2xl shadow-navy-900/20 overflow-hidden">
+      <div class="relative rounded-2xl bg-gradient-to-br from-navy-900 to-navy-800 p-6 sm:p-8 lg:p-10 shadow-2xl shadow-navy-900/20 overflow-hidden">
         <!-- Decorative dots -->
         <div class="absolute top-4 left-4 flex gap-2">
           <div class="w-3 h-3 rounded-full bg-red-400/80"></div>
@@ -64,30 +64,27 @@ const { locale } = Astro.props;
           <div class="w-3 h-3 rounded-full bg-green-400/80"></div>
         </div>
 
-        <div class="mt-4 grid grid-cols-1 md:grid-cols-4 gap-4 lg:gap-6 items-center">
+        <!-- Ingestion pipeline: 3 cards in equal columns with arrows -->
+        <div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6 items-start">
           <!-- Input -->
-          <div class="text-center">
+          <div class="relative text-center">
             <div class="w-14 h-14 mx-auto rounded-xl bg-navy-700/60 flex items-center justify-center mb-3">
               <svg class="w-7 h-7 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
               </svg>
             </div>
             <div class="text-sm font-medium text-navy-300">{locale === "zh" ? "文档 & 聊天" : "Docs & Chat"}</div>
-          </div>
-
-          <!-- Arrow -->
-          <div class="hidden md:flex items-center justify-center">
-            <div class="flex items-center gap-1">
-              <div class="w-12 h-px bg-gradient-to-r from-accent-500/60 to-accent-400"></div>
-              <svg class="w-4 h-4 text-accent-400" fill="currentColor" viewBox="0 0 20 20">
+            <!-- Arrow to next (desktop) -->
+            <div class="hidden md:block absolute top-7 -right-3 lg:-right-4">
+              <svg class="w-5 h-5 text-accent-400/70" fill="currentColor" viewBox="0 0 20 20">
                 <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
               </svg>
             </div>
           </div>
 
           <!-- Claims -->
-          <div class="text-center md:col-span-1">
-            <div class="space-y-2">
+          <div class="relative text-center">
+            <div class="space-y-2 max-w-[200px] mx-auto">
               {[1, 2, 3].map((i) => (
                 <div class="flex items-center gap-2 bg-navy-700/40 rounded-lg px-3 py-2">
                   <div class={`w-2 h-2 rounded-full ${i === 1 ? "bg-green-400" : i === 2 ? "bg-accent-400" : "bg-blue-400"}`}></div>
@@ -96,11 +93,17 @@ const { locale } = Astro.props;
               ))}
             </div>
             <div class="mt-3 text-sm font-medium text-navy-300">{locale === "zh" ? "结构化 Claims" : "Structured Claims"}</div>
+            <!-- Arrow to next (desktop) -->
+            <div class="hidden md:block absolute top-7 -right-3 lg:-right-4">
+              <svg class="w-5 h-5 text-accent-400/70" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+              </svg>
+            </div>
           </div>
 
           <!-- Topic Master -->
           <div class="text-center">
-            <div class="bg-gradient-to-br from-accent-500/20 to-accent-600/10 border border-accent-500/30 rounded-xl p-4">
+            <div class="bg-gradient-to-br from-accent-500/20 to-accent-600/10 border border-accent-500/30 rounded-xl p-4 max-w-[200px] mx-auto">
               <div class="w-10 h-10 mx-auto rounded-lg bg-accent-500/20 flex items-center justify-center mb-2">
                 <svg class="w-5 h-5 text-accent-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
@@ -112,7 +115,55 @@ const { locale } = Astro.props;
                 <div class="h-1.5 rounded bg-accent-500/15 w-3/5 mx-auto"></div>
               </div>
             </div>
-            <div class="mt-3 text-sm font-medium text-navy-300">{locale === "zh" ? "按 Topic 的 Master 视图" : "Master Documents per Topic"}</div>
+            <div class="mt-3 text-sm font-medium text-navy-300">Topic Master</div>
+          </div>
+        </div>
+
+        <!-- Divider between ingestion and consumption -->
+        <div class="flex items-center gap-3 my-5">
+          <div class="flex-1 h-px bg-navy-700/40"></div>
+          <div class="flex items-center gap-2">
+            <svg class="w-3.5 h-3.5 text-accent-400/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+            <span class="text-xs text-navy-500 uppercase tracking-wider">{locale === "zh" ? "知识消费" : "Consumption"}</span>
+            <svg class="w-3.5 h-3.5 text-accent-400/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+          </div>
+          <div class="flex-1 h-px bg-navy-700/40"></div>
+        </div>
+
+        <!-- Consumption layer: 3 cards in the same 3-column grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 lg:gap-6">
+          <!-- Q&A -->
+          <div class="bg-navy-700/30 border border-navy-600/30 rounded-xl p-4 text-center hover:border-accent-500/30 transition-colors">
+            <div class="w-10 h-10 mx-auto rounded-lg bg-purple-500/15 flex items-center justify-center mb-2.5">
+              <svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+              </svg>
+            </div>
+            <div class="text-sm font-medium text-navy-300">{locale === "zh" ? "智能问答" : "AI Q&A"}</div>
+          </div>
+
+          <!-- MCP API -->
+          <div class="bg-navy-700/30 border border-navy-600/30 rounded-xl p-4 text-center hover:border-accent-500/30 transition-colors">
+            <div class="w-10 h-10 mx-auto rounded-lg bg-green-500/15 flex items-center justify-center mb-2.5">
+              <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+              </svg>
+            </div>
+            <div class="text-sm font-medium text-navy-300">MCP API</div>
+          </div>
+
+          <!-- External AI Agents -->
+          <div class="bg-navy-700/30 border border-navy-600/30 rounded-xl p-4 text-center hover:border-accent-500/30 transition-colors">
+            <div class="w-10 h-10 mx-auto rounded-lg bg-blue-500/15 flex items-center justify-center mb-2.5">
+              <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <div class="text-sm font-medium text-navy-300">{locale === "zh" ? "外部 AI 工作流" : "AI Agents"}</div>
           </div>
         </div>
       </div>
