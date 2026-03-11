@@ -189,6 +189,32 @@
     ],
     "description": "每个 MCP 调用返回结构化数据，包含 ID、状态、时间戳和来源 Claim 列表，确保外部系统可在 Topic 级理解基础上按需下钻到 Claim 级证据。"
   },
+  "metrics": {
+    "label": "管理者视角",
+    "title": "用数据证明知识运营的价值",
+    "subtitle": "内置报表中心让管理者实时掌握知识资产规模、使用热度和维护进展，用量化数据支持持续投入决策。",
+    "kpis": [
+      { "value": "1,284", "label": "有效 Claims", "trend": "+12%", "trendLabel": "较上月" },
+      { "value": "86", "label": "活跃 Topics", "trend": "+8%", "trendLabel": "较上月" },
+      { "value": "3,720", "label": "问答会话", "trend": "+23%", "trendLabel": "较上月" },
+      { "value": "94.2%", "label": "Claim 引用率", "trend": "+3.1%", "trendLabel": "较上月" }
+    ],
+    "chartTitle": "知识使用趋势（近 6 个月）",
+    "chartMonths": ["10月", "11月", "12月", "1月", "2月", "3月"],
+    "topClaimsTitle": "高频引用 Claims",
+    "topClaims": [
+      { "title": "部署流程标准步骤", "citations": "328 次引用", "tag": "SOP" },
+      { "title": "客户权限配置 FAQ", "citations": "276 次引用", "tag": "FAQ" },
+      { "title": "数据迁移注意事项", "citations": "214 次引用", "tag": "经验" },
+      { "title": "接口超时排查清单", "citations": "189 次引用", "tag": "排障" }
+    ],
+    "insightTitle": "管理洞察",
+    "insights": [
+      { "icon": "growth", "text": "本月新增 142 条有效 Claim，知识资产持续增长" },
+      { "icon": "reuse", "text": "Top 20 Claim 覆盖了 68% 的问答会话" },
+      { "icon": "maintain", "text": "问题 Claim 平均处理时长从 4.2 天降至 1.8 天" }
+    ]
+  },
   "cta": {
     "title": "准备好让知识真正流动起来了吗？",
     "subtitle": "从导入第一份文档开始，体验从碎片到资产的知识运营闭环。",

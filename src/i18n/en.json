@@ -191,6 +191,32 @@
     ],
     "description": "Every MCP call returns structured data with IDs, status, timestamps, and source Claim references — ensuring external systems can understand at the Topic level and drill down to Claim-level evidence as needed."
   },
+  "metrics": {
+    "label": "For Managers",
+    "title": "Prove the value of knowledge operations with data",
+    "subtitle": "A built-in analytics dashboard gives managers real-time visibility into knowledge asset growth, usage patterns, and maintenance progress — quantified metrics that justify continued investment.",
+    "kpis": [
+      { "value": "1,284", "label": "Active Claims", "trend": "+12%", "trendLabel": "vs last month" },
+      { "value": "86", "label": "Active Topics", "trend": "+8%", "trendLabel": "vs last month" },
+      { "value": "3,720", "label": "Q&A Sessions", "trend": "+23%", "trendLabel": "vs last month" },
+      { "value": "94.2%", "label": "Claim Citation Rate", "trend": "+3.1%", "trendLabel": "vs last month" }
+    ],
+    "chartTitle": "Knowledge usage trend (past 6 months)",
+    "chartMonths": ["Oct", "Nov", "Dec", "Jan", "Feb", "Mar"],
+    "topClaimsTitle": "Most Cited Claims",
+    "topClaims": [
+      { "title": "Standard deployment procedure", "citations": "328 citations", "tag": "SOP" },
+      { "title": "Customer permissions FAQ", "citations": "276 citations", "tag": "FAQ" },
+      { "title": "Data migration guidelines", "citations": "214 citations", "tag": "Exp" },
+      { "title": "API timeout troubleshooting", "citations": "189 citations", "tag": "Debug" }
+    ],
+    "insightTitle": "Management Insights",
+    "insights": [
+      { "icon": "growth", "text": "142 new active Claims this month — knowledge assets growing steadily" },
+      { "icon": "reuse", "text": "Top 20 Claims cover 68% of all Q&A sessions" },
+      { "icon": "maintain", "text": "Avg. issue resolution time dropped from 4.2 to 1.8 days" }
+    ]
+  },
   "cta": {
     "title": "Ready to make knowledge truly flow?",
     "subtitle": "Start by importing your first document and experience the complete knowledge operations loop — from fragments to assets.",
